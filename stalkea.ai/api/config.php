@@ -1,0 +1,1 @@
+{"success":true,"config":{"mysql_api_base_url":"\/api","instagram_api_proxy_url":"\/api\/instagram.php","firebase":{"api_key":"","auth_domain":"","project_id":"","app_id":""}}}
